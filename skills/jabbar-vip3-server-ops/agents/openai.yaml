@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jabbar VIP3 Server Ops"
+  short_description: "Harden and maintain the Jabbar VIP3 Xray server"
+  default_prompt: "Use $jabbar-vip3-server-ops to optimize and verify the VIP3 Xray server."
