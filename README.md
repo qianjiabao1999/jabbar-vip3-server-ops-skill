@@ -21,7 +21,7 @@ skills/jabbar-vip3-server-ops/
 ## Install Locally
 
 ```bash
-git clone https://github.com/superchaospc/jabbar-vip3-server-ops-skill.git
+git clone https://github.com/qianjiabao1999/jabbar-vip3-server-ops-skill.git
 mkdir -p ~/.codex/skills
 ln -s "$(pwd)/jabbar-vip3-server-ops-skill/skills/jabbar-vip3-server-ops" ~/.codex/skills/jabbar-vip3-server-ops
 ```
